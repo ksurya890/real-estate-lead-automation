@@ -19,3 +19,13 @@ Build an automated system that collects incoming leads, extracts customer inform
 - JSON
 - Git and GitHub
 - Google Sheets
+## Lead Qualification Process
+
+The automation will:
+
+1. Collect incoming real estate leads.
+2. Extract customer information using AI.
+3. Validate customer details.
+4. Evaluate property budget and requirements.
+5. Classify leads as Hot, Warm, or Cold.
+6. Store qualified leads in Google Sheets.
