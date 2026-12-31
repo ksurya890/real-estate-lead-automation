@@ -1,0 +1,10 @@
+# Private credentials
+.env
+.env.*
+
+# Python environment
+venv/
+__pycache__/
+
+# Temporary files
+*.log
