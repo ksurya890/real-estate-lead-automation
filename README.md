@@ -54,3 +54,33 @@ The incoming leads will be processed through n8n.
 The AI system will extract customer information, validate the data, evaluate property requirements, and classify leads as Hot, Warm, or Cold.
 
 The qualified lead information will then be stored in Google Sheets.
+
+## Example Lead Input
+
+Example customer information received by the automation:
+
+```json
+{
+  "customer_name": "Amit",
+  "phone": "9876543210",
+  "property_type": "Apartment",
+  "bedrooms": 3,
+  "budget": 7500000,
+  "preferred_location": "Hyderabad"
+}
+
+```
+
+## Example Lead Output
+
+Illustrative AI classification result (not yet tested in a live workflow):
+
+```json
+{
+  "customer_name": "Amit",
+  "property_type": "Apartment",
+  "budget": 7500000,
+  "location": "Hyderabad",
+  "lead_status": "Hot"
+}
+```
