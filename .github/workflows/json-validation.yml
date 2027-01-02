@@ -1,0 +1,24 @@
+
+name: JSON Validation
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  validate-json:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check JSON files
+        run: |
+          find . -name "*.json" -not -path "./.git/*" -print0 |
+          while IFS= read -r -d '' file; do
+            echo "Checking $file"
+            python -m json.tool "$file" > /dev/null
+          done
+          echo "JSON validation completed"
