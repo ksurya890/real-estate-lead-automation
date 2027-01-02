@@ -16,6 +16,7 @@ jobs:
 
       - name: Check JSON files
         run: |
+          set -e
           find . -name "*.json" -not -path "./.git/*" -print0 |
           while IFS= read -r -d '' file; do
             echo "Checking $file"
