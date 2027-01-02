@@ -19,6 +19,7 @@ Build an automated system that collects incoming leads, extracts customer inform
 - JSON
 - Git and GitHub
 - Google Sheets
+
 ## Lead Qualification Process
 
 The automation will:
@@ -29,8 +30,27 @@ The automation will:
 4. Evaluate property budget and requirements.
 5. Classify leads as Hot, Warm, or Cold.
 6. Store qualified leads in Google Sheets.
+
 ## Project Status
 
 Initial project setup completed.
 
 Git and GitHub version control configured.
+
+## Workflow Architecture
+
+The proposed automation architecture supports multiple incoming lead sources.
+
+Lead sources include:
+
+- Website forms
+- WhatsApp
+- Email
+- Facebook Lead Ads
+- Other API integrations
+
+The incoming leads will be processed through n8n.
+
+The AI system will extract customer information, validate the data, evaluate property requirements, and classify leads as Hot, Warm, or Cold.
+
+The qualified lead information will then be stored in Google Sheets.
